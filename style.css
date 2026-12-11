@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f2eb;
+    color: #14161f;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header,
+footer {
+    max-width: 480px;
+    margin: 0 auto 25px;
+}
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+/* O‘yin kartasi markazda */
+.oyin {
+    max-width: 480px;
+    margin: 0 auto 25px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 2px solid #14161f;
+    border-radius: 16px;
+    box-shadow: 6px 6px 0 #14161f;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.qator {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    font-size: 18px;
+    border: 2px solid #999999;
+    border-radius: 8px;
+}
+
+input:focus {
+    border-color: #e8590c;
+    outline: none;
+}
+
+button {
+    padding: 12px 18px;
+    font-size: 16px;
+    border: 2px solid #14161f;
+    border-radius: 8px;
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+.asosiy {
+    background-color: #e8590c;
+    border-color: #e8590c;
+    color: #ffffff;
+}
+
+.asosiy:hover {
+    background-color: #b84508;
+}
+
+/* O‘chirilgan (disabled) tugma va input */
+button:disabled,
+input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Maslahat bloki */
+#maslahat {
+    padding: 14px;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #eeeeee;
+    border-radius: 8px;
+}
+
+.sariq {
+    background-color: #fff3bf;
+}
+
+.yashil {
+    background-color: #b2f2bb;
+}
+
+.qizil {
+    background-color: #ffc9c9;
+}
+
+/* 7 ta doira */
+#doiralar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.doira {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #dddddd;
+}
+
+.ishlatilgan {
+    background-color: #e8590c;
+}
+
+#urinish {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.qayta {
+    display: block;
+    margin: 0 auto 25px;
+}
+
+.qayta:hover {
+    background-color: #14161f;
+    color: #ffffff;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+ol {
+    padding-left: 22px;
+    line-height: 1.6;
+}
+
+/* Telefon uchun */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .qator {
+        flex-direction: column;
+    }
+}

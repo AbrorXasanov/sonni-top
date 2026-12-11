@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Son topish o‘yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Son topish o‘yini</h1>
+        <p>Men 1 dan 100 gacha son o‘yladim. Topa olasizmi?</p>
+    </header>
+
+    <main>
+        <div class="oyin">
+
+            <label for="taxmin">Sizning taxminingiz:</label>
+            <div class="qator">
+                <input type="number" id="taxmin" min="1" max="100" placeholder="1 – 100"
+                       onkeydown="if (event.key === 'Enter') tekshirish()">
+                <button id="tekshirTugma" class="asosiy" onclick="tekshirish()">Tekshirish</button>
+            </div>
+
+            <!-- Maslahat: rangi holatga qarab o‘zgaradi -->
+            <p id="maslahat">Taxminingizni kiriting.</p>
+
+            <!-- 7 ta doira: ishlatilgan urinishlarni ko‘rsatadi (JS yaratadi) -->
+            <div id="doiralar"></div>
+            <p id="urinish">Urinish: 0 / 7</p>
+
+            <button class="qayta" onclick="boshlash()">Qayta boshlash</button>
+
+            <h2>Qoidalar</h2>
+            <ol>
+                <li>Men 1 dan 100 gacha son o‘ylayman.</li>
+                <li>Siz uni topish uchun 7 ta urinishga egasiz.</li>
+                <li>Har bir urinishdan keyin “kattaroq” yoki “kichikroq” deb maslahat beraman.</li>
+                <li>7 ta urinishda topolmasangiz, o‘yin tugaydi.</li>
+            </ol>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Son topish o‘yini</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
